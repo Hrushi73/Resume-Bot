@@ -1,0 +1,94 @@
+{
+  "name": "Hrushikesh Malshikare",
+  "email": "hrushikeshmalshikare710@gmail.com",
+  "phone": "7498071170",
+  "linkedin": "https://linkedin.com/in/hrushikesh-malshikare-5554871ab",
+  "education": {
+    "bachelors": {
+      "degree": "B.E. Computer Engineering",
+      "institution": "Pune Institute of Computer Technology",
+      "cgpa": "9.75",
+      "year": "2019-2023"
+    },
+    "12th": {
+      "school": "Chaitanya’s International School, Pune",
+      "percentage": "87.08%",
+      "year": "2018"
+    },
+    "10th": {
+      "school": "Vidya Pratishthan, Pune",
+      "percentage": "97.00%",
+      "year": "2016"
+    }
+  },
+  "experience": [
+    {
+      "title": "Full Stack Engineer",
+      "company": "Accenture",
+      "location": "Pune, MH",
+      "start_date": "Feb 2025",
+      "end_date": "Current",
+      "responsibilities": [
+        "Designed and developed microservices using Spring Boot following RESTful best practices",
+        "Optimized MongoDB queries improving performance by 40% for 500,000+ daily users"
+      ]
+    },
+    {
+      "title": "Full Stack Engineer (Analyst)",
+      "company": "TIAA India",
+      "location": "Pune, MH",
+      "start_date": "Feb 2023",
+      "end_date": "Feb 2025",
+      "responsibilities": [
+        "Implemented data scraping pipeline to AWS S3",
+        "Enhanced internal Angular tool for better usability and performance",
+        "Built Kafka producer with robust error handling",
+        "Mentored peers on API optimization and caching, reducing latency by 30%",
+        "Optimized MongoDB schema and Java APIs for faster data delivery"
+      ]
+    },
+    {
+      "title": "Problem Curator (Intern)",
+      "company": "iMocha",
+      "location": "Virtual",
+      "start_date": "Aug 2022",
+      "end_date": "Nov 2022",
+      "responsibilities": [
+        "Created and solved competitive programming problems",
+        "Generated test cases for algorithm challenges"
+      ]
+    }
+  ],
+  "certifications": [
+    "Google Certified Professional Cloud Architect",
+    "Google Certified Associate Data Practitioner",
+    "AWS Certified Cloud Practitioner",
+    "Machine Learning - Stanford University (Andrew NG, Coursera)"
+  ],
+  "skills": {
+    "languages": ["C/C++", "Java", "SQL", "JavaScript", "Python"],
+    "frameworks": ["Spring Boot", "Kafka", "React", "Node.js"],
+    "cloud_platforms": ["AWS", "Google Cloud Platform"],
+    "tools": ["Git", "VS Code", "IntelliJ", "PyCharm", "Eclipse"],
+    "core_strengths": [
+      "Analytical Thinking",
+      "Independent Problem-Solving",
+      "Attention to Detail",
+      "Technical Mentorship",
+      "Cross-Functional Collaboration",
+      "Agile Development"
+    ]
+  },
+  "other_activities": [
+    "Swimming",
+    "Reading graphic novels",
+    "Blender 3D modeling"
+  ],
+  "job_preferences": {
+    "notice_period": "30 days",
+    "current_ctc": "12 LPA + 1 lakh bonus INR",
+    "expected_ctc": "16 LPA INR",
+    "relocation": "Yes, open to relocation",
+    "work_authorization": "Authorized to work in India"
+  }
+}
